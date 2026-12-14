@@ -121,7 +121,7 @@ jobs:
     # Pin to the @playwright/test version in package-lock.json; the browser build
     # bundled in the image must match the test runner. Bump both together.
     container:
-      image: mcr.microsoft.com/playwright:v1.62.1-noble
+      image: mcr.microsoft.com/playwright:v1.66.0-noble
 
     services:
       postgres:
@@ -256,7 +256,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Review dependency changes
-        uses: actions/dependency-review-action@v5.0.0
+        uses: actions/dependency-review-action@v5.0.1
         with:
           fail-on-severity: high
 
